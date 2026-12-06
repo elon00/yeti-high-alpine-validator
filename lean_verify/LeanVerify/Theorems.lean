@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms yeti_high_alpine_validator_reentrancy_blocked
+#print axioms yeti_high_alpine_validator_underpaid_rejected
+#print axioms yeti_high_alpine_validator_zero_owner_rejected
+#print axioms yeti_high_alpine_validator_mint_preserves_cap
+#print axioms yeti_high_alpine_validator_mint_conserves_supply_diff
+end LeanVerify
